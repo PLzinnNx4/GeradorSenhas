@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Gerador de Senhas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Gerador de Senhas</h1>
+
+    <div class="senha-box">
+      <span id="senha">clique em gerar</span>
+      <button id="copiar">copiar</button>
+    </div>
+
+    <div class="opcoes">
+      <label>
+        <input type="checkbox" id="maiusculas" checked> Letras maiúsculas
+      </label>
+      <label>
+        <input type="checkbox" id="numeros" checked> Números
+      </label>
+      <label>
+        <input type="checkbox" id="simbolos"> Símbolos
+      </label>
+      <label>
+        Tamanho: <span id="tamanho-valor">12</span>
+        <input type="range" id="tamanho" min="6" max="32" value="12">
+      </label>
+    </div>
+
+    <button id="gerar">Gerar Senha</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

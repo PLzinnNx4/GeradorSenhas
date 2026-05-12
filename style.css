@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #1a1a1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: #2b2b2b;
+  border-radius: 16px;
+  padding: 40px;
+  width: 380px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+}
+
+h1 {
+  color: white;
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 24px;
+}
+
+.senha-box {
+  background-color: #1a1a1a;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  gap: 10px;
+}
+
+#senha {
+  color: #4caf50;
+  font-size: 1rem;
+  word-break: break-all; /* quebra a senha se for muito longa */
+}
+
+.opcoes {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.opcoes label {
+  color: white;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+input[type="range"] {
+  flex: 1;
+  accent-color: #4caf50; /* cor do slider */
+}
+
+button {
+  background-color: #3a3a3a;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background-color: #4a4a4a;
+}
+
+button:active {
+  background-color: #555;
+}
+
+#gerar {
+  width: 100%;
+  background-color: #2e7d32;
+  font-size: 1.1rem;
+}
+
+#gerar:hover {
+  background-color: #388e3c;
+}
+
+#copiar {
+  background-color: #555;
+  font-size: 0.85rem;
+  padding: 8px 14px;
+  white-space: nowrap; /* não quebra o texto do botão */
+}
